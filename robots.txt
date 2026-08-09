@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brockbangasser.github.io/AutoVize/sitemap.xml
+Sitemap: https://brockbangasser.github.io/AutoVizor-support/sitemap.xml
